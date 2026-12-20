@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Satyam Kumar</title>
+<meta name="description" content="Satyam Kumar, IT student at PCCOE Pune. Projects in data engineering, machine learning and full-stack web, plus competitive programming.">
+<meta property="og:title" content="Satyam Kumar">
+<meta property="og:description" content="Five projects written up as contest problems.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://satyambhatt001.github.io/portfolio/">
+<link rel="canonical" href="https://satyambhatt001.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c1518'/%3E%3Cg fill='none' stroke='%23ff7245' stroke-width='2.5'%3E%3Cellipse cx='16' cy='16' rx='12' ry='10'/%3E%3Cellipse cx='17' cy='15' rx='6' ry='4.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c1518;--ink:#eaf2f2;--soft:#9fb3b5;--rule:#2a3d42;--head:#142327;--link:#8fdcf2;--off:#294046;--on:#ff7245;--cyan:#5fdccf;--violet:#d2a8f5;--gold:#ffc069}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+#page{max-width:1080px;margin:auto;padding:32px max(4vw,16px) 60px;display:grid;gap:8px 56px}
+@media(min-width:940px){#page{grid-template-columns:minmax(0,1fr) 250px}main{grid-column:1;grid-row:1/3}aside{grid-column:2}}
+h1,h2,h3,p,ul,figure,dl,dd{margin:0}h1{font-size:clamp(46px,8vw,84px);line-height:1;font-weight:700;letter-spacing:-.02em}
+h2{font-size:28px;line-height:1.2;font-weight:700}h3{font-size:17px;font-weight:600;margin-top:18px;color:var(--link)}
+main p{margin-top:10px;max-width:68ch}a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{border:0;border-bottom:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top}th{background:var(--head);font-weight:600}
+.sub{color:var(--soft);font-size:16px}
+</style>
+</head>
+<body>
+<style>
+header{position:relative;border-bottom:1px solid var(--rule);overflow:hidden}
+#land{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.16) 30%,#000 72%);mask-image:linear-gradient(100deg,rgba(0,0,0,.16) 30%,#000 72%)}
+.hi{position:relative;max-width:1080px;margin:auto;padding:clamp(56px,9vw,110px) max(4vw,16px) clamp(36px,5vw,60px);pointer-events:none}.hi a{pointer-events:auto}
+.hi p{max-width:50ch;margin-top:16px;font-size:18px}
+@media(max-width:700px){#land{-webkit-mask-image:linear-gradient(#000 12%,rgba(0,0,0,.16) 40%);mask-image:linear-gradient(#000 12%,rgba(0,0,0,.16) 40%)}.hi{padding-top:120px}}
+</style>
+<header><canvas id="land" aria-hidden="true"></canvas><div class="hi">
+<h1>Satyam Kumar</h1>
+<p>I study Information Technology at PCCOE, Pune, and graduate in 2027. I solve programming problems every day, 656 days in a row at last count, and the rest of the time I build things.</p>
+<p>These are five of them, written up as contest problems because that’s the format I know best.</p>
+<p class="reach">I’m looking for an internship. <a href="mailto:satyamk071@gmail.com">satyamk071@gmail.com</a>, <a href="https://github.com/satyambhatt001">GitHub</a>, <a href="https://www.linkedin.com/in/satyam-kumar-1971aa347">LinkedIn</a></p>
+</div></header>
+<div id="page">
+
+<main>
+<style>
+.set{margin-top:0}.set td:first-child,.set th:first-child{width:2.4em;text-align:center}.set td:last-child{width:8.5em}
+.set td a{display:inline-block;padding:3px 0}.set .sub{display:block}
+@media(max-width:560px){.set td:last-child{width:6.6em}}@media(min-width:940px){.reach{display:none}}
+</style>
+<table class="set">
+<thead><tr><th>#</th><th>Problem</th><th>Links</th></tr></thead>
+<tbody>
+<tr><td>A</td><td><a href="#a">Parliament Speech Analyser</a><span class="sub">Python, PostgreSQL, BERTopic, Streamlit</span></td><td><a href="https://lok-sabha-speech-analyser.streamlit.app/">live</a>, <a href="https://github.com/satyambhatt001/Parliament-Speech-Analyzer">code</a></td></tr>
+<tr><td>B</td><td><a href="#b">Citywatch</a><span class="sub">FastAPI, Kafka, PostGIS, Neo4j, XGBoost, React</span></td><td><a href="https://github.com/satyambhatt001/citywatch">code</a>, <a href="https://github.com/satyambhatt001/citywatch-pune">Pune</a></td></tr>
+<tr><td>C</td><td><a href="#c">Reviso</a><span class="sub">React, Node.js, Express, MongoDB, LLM APIs</span></td><td><a href="https://reviso-gilt-three.vercel.app">live</a>, <a href="https://github.com/satyambhatt001/reviso">code</a></td></tr>
+<tr><td>D</td><td><a href="#d">ChatSphere</a><span class="sub">React, Node.js, Socket.IO, MongoDB, Redis</span></td><td><a href="https://chatsphere-pied.vercel.app/login">live</a>, <a href="https://github.com/satyambhatt001/ChatSphere">code</a></td></tr>
+<tr><td>E</td><td><a href="#e">CrashGuard</a><span class="sub">Python, YOLOv8, OpenCV, scikit-learn</span></td><td><a href="https://github.com/satyambhatt001/AI-Powered-Dashcam-Risk-Assessment-System-">code</a></td></tr>
+</tbody></table>
+
+<style>
+.prob{margin-top:46px;padding-top:22px;border-top:1px solid var(--rule);scroll-margin-top:0}
+figure{margin-top:20px}figcaption{color:var(--soft);font-size:16px;line-height:1.4;margin-top:8px;max-width:68ch}
+#seats{display:block;width:100%;max-width:600px;height:auto;margin:auto}#seats circle{fill:var(--off)}#seats circle.on{fill:var(--on)}
+#seats text{fill:var(--ink);font:700 104px Figtree,system-ui,sans-serif;text-anchor:middle}
+.opt{margin-top:12px}.opt td{padding:0}.opt button{all:unset;box-sizing:border-box;display:flex;gap:12px;justify-content:space-between;width:100%;min-height:44px;padding:8px 10px;cursor:pointer}
+.opt button:hover{background:var(--head)}.opt button:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.opt [aria-pressed=true]{background:var(--head);font-weight:600}.opt [aria-pressed=true] b{color:var(--on)}.opt b{flex:none}
+</style>
+<section class="prob" id="a">
+<h2>A. Parliament Speech Analyser</h2>
+<p>What did India’s 17th Lok Sabha actually talk about between 2019 and 2024, and who raised what?</p>
+<h3>Input</h3><p>9,951 debates in Hindi and English, many of them scanned. 9.9 million words.</p>
+<h3>Output</h3><p>28,440 speeches, each matched to an MP, grouped into 52 topics. The MP match covers 97.6% of the words spoken.</p>
+<h3>Example</h3>
+<figure><svg id="seats" viewBox="0 0 1000 505" role="img" aria-label="Lok Sabha seats with the chosen group marked"><g></g><text x="500" y="490"></text></svg>
+<table class="opt"><tbody id="pick"></tbody></table>
+<figcaption>How much more each group talks about the topic than the House average. Pick a row. Marked seats show the group’s size at the 2019 election, not where its MPs sat.</figcaption></figure>
+<h3>Note</h3><p>Standard NLP tools quietly delete Hindi. One default drops every non-Latin character, another cuts Devanagari words at each vowel sign. I’d have lost about half the corpus without an error message.</p>
+</section>
+
+<style>
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--on);cursor:pointer}
+.io td:first-child{width:50%}.io output,.io span{font-weight:600}.hot{color:var(--on)}
+</style>
+<section class="prob" id="b">
+<h2>B. Citywatch</h2>
+<p>A city produces incident reports, events, crowd readings and news all day. Find the area where something unusual is happening, and say why.</p>
+<h3>Input</h3><p>Streams over Kafka from a simulated city. The Pune edition also reads live local headlines.</p>
+<h3>Output</h3><p>Flagged areas, a risk score for the next 12 hours, and an answer to “why here?” with numbered evidence.</p>
+<h3>Example</h3>
+<p><label for="inc">An area normally sees 6 incidents in 12 hours. Today it has:</label></p>
+<input type="range" id="inc" min="0" max="30" value="9">
+<table class="io"><thead><tr><th>Input</th><th>Output</th></tr></thead><tbody><tr><td><output id="incN" for="inc">9</output> incidents</td><td aria-live="polite"><span id="spike"></span><br><small id="odds" class="sub"></small></td></tr></tbody></table>
+<h3>Note</h3><p>My first detector raised 2.93 false alarms per area every week, which nobody would keep reading. Tuning brought that to 0.28. The price was recall: it now catches 76% of planted episodes instead of 82%. On simulated cities it had never seen, the risk model scored 0.917 AUC.</p>
+</section>
+
+<section class="prob" id="c">
+<h2>C. Reviso</h2>
+<p>Before every interview I had ten tabs open: GFG, old notes, LeetCode discussions, my own docs. I still couldn’t find the answer I wanted.</p>
+<h3>Input</h3><p>950+ interview questions kept as Markdown files, plus your resume if you want to be questioned on it.</p>
+<h3>Output</h3><p>Flashcards, quizzes, a mock interviewer that scores you out of 10, and a list of what to revise today.</p>
+<h3>Note</h3><p>Language models get quiz questions wrong. Every reply is checked before you see it: four distinct options, one valid answer, and for “spot the bug”, code that really changed. More than 400 students have visited the site.</p>
+</section>
+
+<section class="prob" id="d">
+<h2>D. ChatSphere</h2>
+<p>Two people and an AI assistant share a conversation. Deliver every message the moment it’s sent.</p>
+<h3>Input</h3><p>Messages, images and files. Type @ai to bring the assistant in.</p>
+<h3>Output</h3><p>Real-time delivery over Socket.IO, with typing indicators and online status.</p>
+<h3>Note</h3><p>Sign-up needs a six-digit code by email. Codes last ten minutes, allow five wrong tries and are stored only as hashes.</p>
+</section>
+
+<style>
+.frames{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:12px}.frames button{height:44px;padding:0;border:0;border-radius:0;background:var(--off);cursor:pointer}.frames [aria-pressed=true]{background:var(--on)}
+@media(max-width:560px){.frames{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="prob" id="e">
+<h2>E. CrashGuard</h2>
+<p>A dashcam sees vehicles and pedestrians. Warn the driver when the danger is real, and stay quiet when it isn’t.</p>
+<h3>Input</h3><p>Dashcam video. YOLOv8 finds the objects in each frame, and each frame is marked risky or safe.</p>
+<h3>Output</h3><p>An audio alert if at least 10 of the last 30 frames are risky.</p>
+<h3>Example</h3><p>Click frames to change them.</p>
+<div class="frames" id="frames"></div>
+<p aria-live="polite" id="alert"></p>
+</section>
+
+<section class="prob" id="research">
+<h2>Research</h2>
+<p>From May to July 2025 I was a research intern at NIT Patna, mapping how the Danapur region has urbanised. I combined radar and optical images from the Sentinel-1 and Sentinel-2 satellites in Google Earth Engine and classified land cover with a Random Forest. Overall accuracy was 91.38%, and the maps showed more than 220 hectares of change.</p>
+</section>
+
+<style>
+.cf{margin-top:14px}.cf td:nth-child(n+2),.cf th:nth-child(n+2){text-align:right}
+#days{display:block;width:100%;height:auto;margin-top:12px;fill:var(--off)}#days .on{fill:var(--on)}
+.cf b{font-weight:600}
+</style>
+<section class="prob" id="contests">
+<h2>Contests</h2>
+<table class="cf"><thead><tr><th>Site</th><th>Peak</th><th>Contests</th></tr></thead><tbody>
+<tr><td><a href="https://codeforces.com/profile/quagmiree">Codeforces</a></td><td><b style="color:var(--cyan)">1473 Specialist</b></td><td>33</td></tr>
+<tr><td><a href="https://leetcode.com/u/isatyambhatt/">LeetCode</a></td><td><b style="color:var(--gold)">1900 Knight</b></td><td>32</td></tr>
+<tr><td><a href="https://www.codechef.com/users/codigo25_nope">CodeChef</a></td><td><b style="color:var(--violet)">1830 4★</b></td><td>21</td></tr>
+</tbody></table>
+<p>I placed 1188th of more than 1.4 lakh in TCS CodeVita Season 13. I’ve solved 2,186 problems: 538 from competitive programming, 1,538 in DSA (432 easy, 905 medium, 201 hard) and 110 basics. That puts me at 798 on <a href="https://codolio.com/profile/satyambhatt">Codolio</a>’s global leaderboard.</p>
+<p>At college I’m the Competitive Programming Executive of the Microsoft Learn Student Chapter. I designed a track for 50+ first-year students and helped run contests with 100+ attendees.</p>
+<figure><svg id="days" viewBox="0 0 940 70" role="img" aria-label="656 squares, one per day of the streak"></svg>
+<input type="range" id="day" min="1" max="656" value="656" aria-labelledby="dayT">
+<figcaption><span id="dayT"></span> One square per day, one column per week. Counts are from Codolio, December 2026.</figcaption></figure>
+</section>
+</main>
+
+<style>
+aside{font-size:17px;line-height:1.45}aside section{border-top:2px solid var(--rule);margin-top:20px;padding-top:10px}aside h2{font-size:17px}
+aside div{padding:4px 0 0}aside a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}aside p+p{margin-top:8px}
+@media(min-width:940px){aside section:first-child{margin-top:0}aside{position:sticky;top:20px;align-self:start}}
+</style>
+<aside>
+<section><h2>Contact</h2><div><a href="mailto:satyamk071@gmail.com">satyamk071@gmail.com</a><br><a href="https://github.com/satyambhatt001">GitHub</a><br><a href="https://www.linkedin.com/in/satyam-kumar-1971aa347">LinkedIn</a></div></section>
+<section><h2>Looking for</h2><div><p>Internships in software engineering, data or ML. India or remote.</p></div></section>
+<section><h2>I write</h2><div><p>C++ for contests. Python and SQL for data. JavaScript for the web.</p></div></section>
+<section><h2>Jump to</h2><div><a href="#research">Research</a><br><a href="#contests">Contests</a></div></section>
+</aside>
+</div>
+
+<script>
+{
+// Terrain: contour lines of a slowly drifting height field; the pointer raises a hill
+const cv=document.getElementById('land'),x=cv.getContext('2d'),S=11,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,mx=-999,my=-999,lift=0,want=0,seen=true,last=0;
+const height=(a,b,t)=>{const u=a/190,v=b/150;let h=Math.sin(u*1.3+t)+Math.sin(v*1.7-t*.7+u*.6)+.7*Math.sin(u*2.1-v*1.4+t*.5)+.45*Math.sin(u*3.7+v*2.9-t*.4);
+if(lift>.01){const d=((a-mx)**2+(b-my)**2)/9000;h+=2.4*lift*Math.exp(-d)}return h};
+const draw=t=>{const nx=Math.ceil(W/S)+1,ny=Math.ceil(H/S)+1,f=new Float32Array(nx*ny);
+for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)f[j*nx+i]=height(i*S,j*S,t);
+x.clearRect(0,0,W,H);
+for(let n=0;n<15;n++){const L=-2.8+n*.42;x.beginPath();
+for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){const a=f[j*nx+i],b=f[j*nx+i+1],c=f[(j+1)*nx+i+1],d=f[(j+1)*nx+i],X=i*S,Y=j*S,q=[];
+if(a>L!==b>L)q.push(X+S*(L-a)/(b-a),Y);if(b>L!==c>L)q.push(X+S,Y+S*(L-b)/(c-b));if(d>L!==c>L)q.push(X+S*(L-d)/(c-d),Y+S);if(a>L!==d>L)q.push(X,Y+S*(L-a)/(d-a));
+for(let k=0;k+3<q.length;k+=4){x.moveTo(q[k],q[k+1]);x.lineTo(q[k+2],q[k+3])}}
+const top=n>=11;x.strokeStyle=top?'#ff7245':n%4===0?'#6fc3d8':'#2f6674';x.lineWidth=top||n%4===0?1.5:1;x.stroke()}};
+const size=()=>{const r=cv.getBoundingClientRect(),p=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*p;cv.height=H*p;x.setTransform(p,0,0,p,0,0);draw(last/9000+2)};
+const ro=new ResizeObserver(size);ro.observe(cv);
+if(!calm){const host=cv.parentElement;
+host.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;want=1});host.addEventListener('pointerleave',()=>want=0);
+const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(cv);
+const run=t=>{if(seen&&t-last>32){last=t;lift+=(want-lift)*.09;draw(t/9000+2)}requestAnimationFrame(run)};requestAnimationFrame(run)}
+}
+{
+const $=i=>document.getElementById(i);
+// Seats: 543 in 12 rows, sorted by angle so a group forms a wedge
+const R=12,N=543,rad=[...Array(R)].map((_,i)=>215+i*24.5),sum=rad.reduce((a,b)=>a+b),cnt=rad.map(r=>Math.round(N*r/sum));
+cnt[R-1]+=N-cnt.reduce((a,b)=>a+b);
+const seats=[];
+rad.forEach((r,i)=>{for(let k=0;k<cnt[i];k++){const t=Math.PI*(1-k/(cnt[i]-1));seats.push([t,500+r*Math.cos(t),494-r*Math.sin(t)])}});
+seats.sort((a,b)=>b[0]-a[0]);
+const g=document.querySelector('#seats g');
+g.innerHTML=seats.map(s=>`<circle cx="${s[1].toFixed(1)}" cy="${s[2].toFixed(1)}" r="8.6"/>`).join('');
+const F=[['Punjab MPs on drug abuse',13,150,'10×'],['TDP and YSR Congress on the Vizag steel plant and special status',25,330,'9×'],['DMK on river water disputes',24,420,'6×'],['Women MPs on women’s reservation',78,230,'3.4×']];
+$('pick').innerHTML=F.map(f=>`<tr><td><button type="button"><span>${f[0]}</span><b>${f[3]}</b></button></td></tr>`).join('');
+const btn=[...$('pick').querySelectorAll('button')],show=n=>{const f=F[n];[...g.children].forEach((c,i)=>c.classList.toggle('on',i>=f[2]&&i<f[2]+f[1]));
+document.querySelector('#seats text').textContent=f[3];btn.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+btn.forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0);
+
+// Chance of k or more incidents when 6 are usual (Poisson tail); flagged below 0.001
+const spike=()=>{const k=+$('inc').value;let t=Math.exp(-6),c=0;for(let i=0;i<k;i++){c+=t;t*=6/(i+1)}
+const p=Math.max(0,1-c),hot=p<.001;$('incN').textContent=k;$('spike').textContent=hot?'SPIKE':'OK';$('spike').className=hot?'hot':'';
+$('odds').textContent=p>.5?'A normal day.':p<1e-6?'Under one in a million by chance.':`By chance, about 1 in ${Math.round(1/p).toLocaleString('en-IN')}.`};
+$('inc').addEventListener('input',spike);spike();
+
+const B=$('frames');B.innerHTML=[...Array(30)].map((_,i)=>`<button type="button" aria-label="Frame ${i+1}" aria-pressed="${[4,9,12,15,17,20,22].includes(i)}"></button>`).join('');
+const risk=()=>{const n=B.querySelectorAll('[aria-pressed=true]').length,h=n>=10;$('alert').className=h?'hot':'';$('alert').textContent=`${n} of 30 risky. `+(h?'Alert.':'Quiet.')};
+B.addEventListener('click',e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');risk()}});risk();
+
+$('days').innerHTML=[...Array(656)].map((_,i)=>`<rect x="${(i/7|0)*10+.5}" y="${i%7*10+.5}" width="9" height="9"/>`).join('');
+const D=[...$('days').children],day=()=>{const d=+$('day').value;D.forEach((e,i)=>e.classList.toggle('on',i<d));$('dayT').textContent=`Day ${d} of 656.`};
+$('day').addEventListener('input',day);day();
+}
+</script>
+</body>
+</html>
